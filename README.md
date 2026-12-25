@@ -1,6 +1,6 @@
 # Trip Fuel Consumption of Petrol Cars
 
-**Live dashboard:** (paste your Streamlit link here)
+**Live dashboard:** https://trip-fuel-consumption-ksrpfbtbqlpvdhxbcuxjd9.streamlit.app/
 
 ## Problem
 Petrol use changes a lot between trips. This project predicts fuel use per trip and finds the factors linked to higher use.
